@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>خاطرات</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link href="https://cdn.jsdelivr.net/npm/vazirmatn@33.0.3/Vazirmatn-font-face.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/"><span class="logo">ک</span><span>ویکی کتاب‌ها</span></a>
+  <form class="search" id="searchForm" autocomplete="off">
+    <input id="q" type="search" placeholder="جستجو در نام‌ها و متن کتاب‌ها…">
+    <div id="suggest" class="suggest" hidden></div>
+  </form>
+  <div class="status" id="status"><span class="dot"></span><span id="statusText">آماده</span></div>
+  <label class="btn primary edit-only" title="افزودن EPUB">
+    <input type="file" id="fileInput" accept=".epub" multiple hidden>
+    + افزودن کتاب
+  </label>
+</header>
+<div class="shell">
+  <nav class="side" id="side">
+    <a href="#/" data-r="home">خانه</a>
+    <a href="#/list/person" data-r="person">اشخاص <b data-c="person"></b></a>
+    <a href="#/list/place" data-r="place">مکان‌ها <b data-c="place"></b></a>
+    <a href="#/list/org" data-r="org">سازمان‌ها <b data-c="org"></b></a>
+    <a href="#/list/subject" data-r="subject">موضوعات <b data-c="subject"></b></a>
+    <a href="#/timeline" data-r="timeline">گاه‌شمار <b data-c="dates"></b></a>
+    <a href="#/books" data-r="books">کتاب‌ها <b data-c="books"></b></a>
+    <hr class="edit-only">
+    <a href="#/settings" data-r="settings" class="edit-only">تنظیمات</a>
+    <div class="log" id="log"></div>
+  </nav>
+  <main id="main"></main>
+</div>
+<div class="drop" id="drop"><div>فایل‌های EPUB را اینجا رها کنید</div></div>
+<div class="toast" id="toast" hidden></div>
+<script>window.WIKI_STATIC=true</script>
+<script src="app.js"></script>
+</body>
+</html>
